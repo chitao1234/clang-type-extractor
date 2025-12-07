@@ -1,0 +1,22 @@
+[
+  {
+    "directory": "/home/chi/ddev/clang-type-extractor/fixtures/dependency_builder",
+    "command": "clang -std=c11 -x c -c c_complex.h",
+    "file": "/home/chi/ddev/clang-type-extractor/fixtures/dependency_builder/c_complex.h"
+  },
+  {
+    "directory": "/home/chi/ddev/clang-type-extractor/fixtures/dependency_builder",
+    "command": "clang++ -std=c++17 -x c++ -c cpp_complex.hpp",
+    "file": "/home/chi/ddev/clang-type-extractor/fixtures/dependency_builder/cpp_complex.hpp"
+  },
+  {
+    "directory": "/home/chi/ddev/clang-type-extractor/fixtures/dependency_builder",
+    "command": "clang++ -std=c++17 -x c++ -c cpp_entangled.hpp",
+    "file": "/home/chi/ddev/clang-type-extractor/fixtures/dependency_builder/cpp_entangled.hpp"
+  },
+  {
+    "directory": "/home/chi/ddev/clang-type-extractor/fixtures/dependency_builder",
+    "command": "clang++ -std=c++17 -x c++ -c cpp_mixed.hpp",
+    "file": "/home/chi/ddev/clang-type-extractor/fixtures/dependency_builder/cpp_mixed.hpp"
+  }
+]
